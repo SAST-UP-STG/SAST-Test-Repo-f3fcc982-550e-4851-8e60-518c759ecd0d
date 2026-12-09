@@ -24,7 +24,7 @@
     }
   },
   "scanSettingsSAST": {
-    "enableScan": false,
+    "enableScan": true,
     "scanPullRequests": true,
     "enableRemediation": false,
     "enableSecretsScan": false,
